@@ -2,6 +2,7 @@
 const { app, BrowserWindow, dialog } = require('electron')
 const { start } = require('./linux.cjs')
 
+// Kısayola tekrar tıklandığında aynı profili iki pencereyle açmayalım.
 if (!app.requestSingleInstanceLock()) app.quit()
 else {
   app.whenReady().then(start).then(win => {

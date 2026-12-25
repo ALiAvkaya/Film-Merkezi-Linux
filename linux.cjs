@@ -33,6 +33,7 @@ async function localFile({ url, method }) {
 
 function openWindow() {
   const { width, height } = screen.getPrimaryDisplay().workAreaSize
+  // TV arayüzü 1920 × 1080 üzerine kurulu. Pencereyi 16:9 oranında tutuyoruz.
   const scale = Math.min(0.83, width / 2000, height / 1190)
   const win = new BrowserWindow({
     width: Math.round(1920 * scale), height: Math.round(1080 * scale),
