@@ -38,7 +38,7 @@ async function download(url) {
   return response.body
 }
 
-// Keep the current executable intact until the complete download is verified.
+// Boyut ve SHA-256 doğrulanana kadar mevcut AppImage yerinde kalır.
 async function replaceImage(image, release, stream) {
   const original = await fs.lstat(image)
   if (!original.isFile() || original.uid !== process.getuid()) throw Error('Not a user-owned AppImage')
