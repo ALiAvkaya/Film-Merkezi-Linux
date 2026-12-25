@@ -1,8 +1,8 @@
 Film Merkezi Linux
 
-Özgün TV projesi
+Film Merkezi TV
 Film Merkezi’ni geliştirip kaynak kodunu paylaşan @enesk4yh4n-lab
-ve tüm katkıcılara teşekkür ederiz.
+ve projeye katkıda bulunan herkese teşekkür ederim.
 https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi
 https://www.buymeacoffee.com/destekfilmmerkezi
 
@@ -11,8 +11,7 @@ Ali Avkaya (@ALiAvkaya)
 Ortak yazar (Co-author) — OpenAI Codex (yapay zekâ)
 https://github.com/ALiAvkaya/Film-Merkezi-Linux
 
-Bu bağımsız topluluk uyarlaması Linux masaüstü arayüzünü, ağ bağlantısını,
-yerel kayıtları ve AppImage paketini ekler. Özgün TV projesinin resmî sürümü değildir.
+Bu sürümü TV projesinden bağımsız olarak Linux için hazırladım.
 
 İçerik ve sorumluluk
 Film Merkezi Linux video barındırmaz ve yayın hizmeti sunmaz. Üçüncü taraf
@@ -25,7 +24,7 @@ MIT License
 
 Copyright (c) 2026 Film Merkezi contributors
 Copyright (c) 2026 HDFilmCehennemi Nuvio provider contributors
-Copyright (c) 2026 Ali Avkaya (Linux adaptation)
+Copyright (c) 2026 Ali Avkaya (Film Merkezi Linux)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
