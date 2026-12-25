@@ -1,7 +1,7 @@
 'use strict'
 const { app } = require('electron')
 const online = process.argv.includes('--online')
-// The main process uses Node HTTPS, independent of Chromium's emulated network.
+// Chromium'u çevrimdışı yapmak ana sürecin Node HTTPS isteklerini durdurmaz.
 if (!online) require('../network.cjs').request = async () => { throw Error('Offline test') }
 const { start } = require('../linux.cjs')
 const fs = require('node:fs')
@@ -27,10 +27,25 @@ app.whenReady().then(async () => {
     throw Error(source + '\n' + await js('document.body.innerText.slice(0,800)'))
   }
   const click = key => js(`document.querySelector('[data-focus="${key}"]').click()`)
+  const press = keyCode => {
+    web.sendInputEvent({ type: 'keyDown', keyCode })
+    web.sendInputEvent({ type: 'keyUp', keyCode })
+  }
   console.log(dir)
   await wait("!!document.querySelector('[data-focus=wizard-next]')")
   await shot('start')
   if (!online) await click('wizard-choice-en')
+  win.focus()
+  web.focus()
+  press('Up')
+  await wait("document.activeElement.dataset.focus?.startsWith('wizard-choice-')")
+  press('Down')
+  await wait("document.activeElement.dataset.focus === 'wizard-next'")
+  press('Enter')
+  await wait("!!document.querySelector('[data-focus=wizard-details]')")
+  press('Escape')
+  await wait("!!document.querySelector('[data-focus=wizard-choice-tr]')")
+  console.log('Arrow keys, Enter and Esc OK')
   await click('wizard-next')
   await click('wizard-details')
   const notice = await js("document.getElementById('legal-card').innerText")
