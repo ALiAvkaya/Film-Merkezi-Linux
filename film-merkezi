@@ -2,6 +2,7 @@
 set -eu
 unset ELECTRON_RUN_AS_NODE
 cd "$(dirname "$(readlink -f "$0")")"
+# Dağıtım iki sürümü de sunuyorsa test edilen Electron 43'ü kullan.
 for runtime in electron43 electron; do
     if command -v "$runtime" >/dev/null 2>&1; then
         exec "$runtime" . "$@"
