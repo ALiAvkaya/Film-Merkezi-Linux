@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+unset ELECTRON_RUN_AS_NODE
+cd "$(dirname "$(readlink -f "$0")")"
+for runtime in electron43 electron; do
+    if command -v "$runtime" >/dev/null 2>&1; then
+        exec "$runtime" . "$@"
+    fi
+done
+echo "Film Merkezi için Electron gerekiyor (CachyOS paketi: electron43)." >&2
+exit 1

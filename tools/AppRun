@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+unset ELECTRON_RUN_AS_NODE
+dir=$(dirname "$(readlink -f "$0")")
+exec "$dir/film-merkezi" "$@"

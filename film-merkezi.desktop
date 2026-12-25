@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Film Merkezi
+Comment=Film, dizi ve IPTV medya merkezi
+Exec=film-merkezi
+Icon=film-merkezi
+Terminal=false
+Categories=AudioVideo;Video;Player;
+Keywords=Film;Dizi;IPTV;
+StartupWMClass=film-merkezi
+StartupNotify=true

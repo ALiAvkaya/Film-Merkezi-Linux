@@ -1,0 +1,3 @@
+c3ded54175b5e6dee523858a43ff765b679bbbd119d6fc830e827c62b8ddcbe8 https://github.com/electron/electron/releases/download/v43.8.9/electron-v43.8.9-linux-x64.zip
+617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46 https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64
+e8c1169c4af66c3184d7ee110713d4be04befe671fa358e2c1591ee840553b03 https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage

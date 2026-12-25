@@ -1,0 +1,44 @@
+[
+  {
+    "name": "enesk4yh4n-lab/Film-Merkezi-Eklentiler",
+    "url": "https://raw.githubusercontent.com/enesk4yh4n-lab/Film-Merkezi-Eklentiler/main/filmmerkezi-repository.json",
+    "id": "film-merkezi-eklentiler",
+    "revision": 306,
+    "fingerprint": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4"
+  },
+  {
+    "name": "sabribeyaz-bot/Film-Merkezi-Ek-Siteler",
+    "url": "https://raw.githubusercontent.com/sabribeyaz-bot/Film-Merkezi-Ek-Siteler/main/v2/filmmerkezi-repository.json",
+    "id": "ek-siteler",
+    "revision": 6,
+    "fingerprint": "0b453e269f03f03922de9e8180df233eacb16599e1a493d2fa1fe3936c16c150"
+  },
+  {
+    "name": "bekirakcagoz/Seans-Deposu",
+    "url": "https://raw.githubusercontent.com/bekirakcagoz/Seans-Deposu/main/filmmerkezi-repository.json",
+    "id": "seans",
+    "revision": 2,
+    "fingerprint": "a8d140503e096956150d01ee4282631e9e158e03f6ae91411cc077ff164636fc"
+  },
+  {
+    "name": "sabribeyaz-bot/Film-Merkezi-Topluluk-Eklentiler",
+    "url": "https://raw.githubusercontent.com/sabribeyaz-bot/Film-Merkezi-Topluluk-Eklentiler/main/filmmerkezi-repository.json",
+    "id": "topluluk-eklentiler",
+    "revision": 2,
+    "fingerprint": "8c3c51f914431dc5f6570ba2656a463cdc29d1f64800477a6820fb323cb8b9b5"
+  },
+  {
+    "name": "sabribeyaz-bot/Film-Merkezi-Eklentiler",
+    "url": "https://raw.githubusercontent.com/sabribeyaz-bot/Film-Merkezi-Eklentiler/main/filmmerkezi-repository.json",
+    "id": "film-merkezi-eklentiler",
+    "revision": 230,
+    "fingerprint": "964c21a3641c0ce6b5c74a6e9424d2e58297f03948847250752109422d780029"
+  },
+  {
+    "name": "ismailhtuncer/TizenTV-Film-Merkezi",
+    "url": "https://raw.githubusercontent.com/ismailhtuncer/TizenTV-Film-Merkezi/main/filmmerkezi-repository.json",
+    "id": "film-merkezi-puhutv",
+    "revision": 5,
+    "fingerprint": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4"
+  }
+]

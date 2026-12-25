@@ -1,0 +1,17 @@
+{
+  "name": "film-merkezi-linux",
+  "productName": "Film Merkezi",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "./film-merkezi",
+    "test": "node --test --test-isolation=none test/*.test.cjs"
+  },
+  "author": "Ali Avkaya",
+  "contributors": [
+    "OpenAI Codex (AI co-author)"
+  ],
+  "repository": "github:ALiAvkaya/Film-Merkezi-Linux"
+}
