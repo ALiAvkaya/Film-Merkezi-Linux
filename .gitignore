@@ -1,8 +1,10 @@
+# Yerel derlemeler, indirilen araçlar ve yarım kalan indirmeler
 .build/
 dist/
 node_modules/
 *.log
 *.AppImage
 *.part
+# Kişisel ortam ayarları
 .env
 .env.*

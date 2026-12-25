@@ -1,2 +1,2 @@
-# Preserve the exact bytes of the upstream signed files.
+# Satır sonlarını dönüştürmek TV çekirdeğinin imza kontrolünü bozar.
 uygulama/** -text
