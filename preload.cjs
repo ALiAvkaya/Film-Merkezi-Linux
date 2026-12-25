@@ -1,7 +1,7 @@
 'use strict'
 const { contextBridge, ipcRenderer } = require('electron')
 
-// The packaged bootstrap takes the transport before loading any site modules.
+// Başlatıcı ağ bağlantısını eklentiler yüklenmeden önce bir kez devralır.
 let claimed = false
 contextBridge.exposeInMainWorld('takeFilmTransport', progress => {
   if (claimed) throw Error('Transport already initialized')

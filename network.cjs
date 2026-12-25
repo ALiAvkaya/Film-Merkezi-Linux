@@ -30,7 +30,8 @@ async function request(message, signal, progress) {
   if (referer && /^https?:\/\//i.test(referer) && referer.length <= 4096) headers.Referer = referer
   if (method === 'POST') headers['Content-Length'] = Buffer.byteLength(body)
 
-  // Pin the checked address for this connection. Redirects go back to the core policy.
+  // DNS yanıtı değişse bile bağlantı yalnızca kontrol edilen IP'ye gider.
+  // Yönlendirmeleri çekirdek her yeni adres için yeniden değerlendirir.
   const { address } = await dns.lookup(target.hostname, { family: 4 })
   if (!isIPv4(address) || blocked.check(address)) throw Error('Non-public address')
   const options = { method, signal, headers, family: 4, agent: false,
