@@ -1,47 +1,67 @@
 # Film Merkezi Linux
 
-**Samsung Tizen TV’deki Film Merkezi’ni Linux masaüstünde kullanın.** Film ve dizi kataloglarında arama yapın, listenizi oluşturun ve izlemeye kaldığınız yerden devam edin. Kendi M3U veya M3U8 listelerinizi de ekleyebilirsiniz.
+Televizyonumda kullandığım [Film Merkezi](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi) uygulamasını çok sevdim. Bilgisayarımda da kullanmak isteyince Linux’a uyarladım.
 
-**Özgün proje · [Film Merkezi TV](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi)**<br>
-TV arayüzünü, oynatıcıyı ve eklenti sistemini geliştirip kaynak kodunu paylaşan [@enesk4yh4n-lab](https://github.com/enesk4yh4n-lab) ve tüm katkıcılara teşekkür ederiz. Linux uyarlamasını onların emeği mümkün kıldı. [Özgün geliştiriciyi destekleyebilirsiniz.](https://www.buymeacoffee.com/destekfilmmerkezi)
+Film Merkezi’ni geliştirip kaynak kodunu paylaşan [@enesk4yh4n-lab](https://github.com/enesk4yh4n-lab) ve projeye katkıda bulunan herkese teşekkür ederim. [Geliştiriciye bir kahve ısmarlayabilirsiniz.](https://www.buymeacoffee.com/destekfilmmerkezi)
 
-Bu bağımsız Linux uyarlamasının bakımını Ali Avkaya üstleniyor. Linux’a özgü sorunları [bu depoda bildirin](https://github.com/ALiAvkaya/Film-Merkezi-Linux/issues).
+**[Linux için indir (AppImage, x86_64)](https://github.com/ALiAvkaya/Film-Merkezi-Linux/releases/latest/download/Film-Merkezi-Linux-x86_64.AppImage)** · [Tüm sürümler](https://github.com/ALiAvkaya/Film-Merkezi-Linux/releases)
 
-[AppImage indir](https://github.com/ALiAvkaya/Film-Merkezi-Linux/releases/latest/download/Film-Merkezi-Linux-x86_64.AppImage) · [Kurulum](#kurulum) · [Depolar](#depolar) · [İçerik ve sorumluluk](#içerik-ve-sorumluluk) · [Lisanslar](#lisanslar-ve-katkıda-bulunanlar)
-
-![İlk kurulumda kullanılabilen altı depo](docs/repos.png)
+> [!TIP]
+> Fare de çalışıyor ama Film Merkezi aslında televizyon kumandası için tasarlanmış. Menülerde **yön tuşlarıyla** gezinmek daha rahat. Seçmek için **Enter**, geri dönmek için **Esc** tuşuna basın.
 
 ## Kurulum
 
-**AppImage · Linux x86_64.** Sürümler sayfasından `Film-Merkezi-Linux-x86_64.AppImage` dosyasını indirin. Dosya yöneticisinde özelliklerini açın, çalıştırma izni verin ve çift tıklayın. Electron pakete dahildir. Terminal kullanıyorsanız dosyanın bulunduğu klasörde şu komutları çalıştırın.
+İndirdiğiniz AppImage dosyasına sağ tıklayın. **Özellikler → İzinler** bölümünden çalıştırma izni verip dosyaya çift tıklayın. Electron paketin içinde geliyor.
+
+<details>
+<summary>Terminalden çalıştırmak için</summary>
+
+Dosyayı indirdiğiniz klasörde şu iki komutu çalıştırın.
 
 ```sh
 chmod +x Film-Merkezi-Linux-x86_64.AppImage
 ./Film-Merkezi-Linux-x86_64.AppImage
 ```
 
-FUSE kullanılamıyorsa aynı dosyayı `./Film-Merkezi-Linux-x86_64.AppImage --appimage-extract-and-run` ile deneyebilirsiniz. Chromium korumalı alanı etkin kalır. Bazı dağıtımlar ayrıcalıksız kullanıcı ad alanlarını kısıtlayabilir.
+FUSE hatası alırsanız `./Film-Merkezi-Linux-x86_64.AppImage --appimage-extract-and-run` komutunu deneyin. Bazı dağıtımlarda kullanıcı ad alanlarına getirilen kısıtlamalar da uygulamanın açılmasını engelleyebilir.
 
-**Kaynak koddan çalıştırma.** Sisteminizde `electron43` veya `electron` kuruluysa proje klasöründen `./film-merkezi` çalıştırın. npm paketi yüklemek gerekmez. `desktop-file-utils` kuruluysa `./menuye-ekle.sh` ile mevcut klasöre işaret eden kullanıcı menüsü kısayolu oluşturabilirsiniz. Klasörü taşırsanız komutu yeni konumda tekrarlayın.
+</details>
+
+<details>
+<summary>Kaynak koddan çalıştırmak için</summary>
+
+Sisteminizde `electron43` veya `electron` kuruluysa proje klasöründe `./film-merkezi` komutunu çalıştırın. npm ile ek paket kurmanız gerekmiyor.
+
+Uygulamayı menüye eklemek için `desktop-file-utils` kurulu olmalı. Ardından `./menuye-ekle.sh` komutunu çalıştırın. Kısayol bu klasörü kullandığı için klasörü taşırsanız komutu yeni konumda tekrarlayın.
+
+</details>
 
 ## İlk kullanım
 
-1. İnternete bağlıyken uygulamayı açın. Hazır depoların katalogları ilk açılışta yayıncılarından indirilir. Dilinizi seçin ve kullanım bilgilendirmesini okuyun.
-2. **Hazır depolar** ekranında kullanmak istediğiniz depoyu seçin. Özgün geliştiricinin deposu ilk sıradadır.
-3. Arama tercihlerinizi belirledikten sonra **Kendim seçeyim** ile siteleri işaretleyin. Gerekli çözümleyiciler birlikte yüklenir. Kurulum tamamlanınca uygulamayı yeniden başlatın.
-4. Diğer depolara ve güncellemelere **Seçenekler → Güncelleme Merkezi** üzerinden ulaşın. Eklenti yüklemeden devam ettiyseniz ana sayfanın boş olması normaldir.
+İlk açılışta uygulama altı deponun eklenti listelerini indiriyor. Bu yüzden internet bağlantısı gerekiyor.
 
-![Seçilen depodaki site eklentilerinin listesi](docs/choose.png)
+1. Dilinizi seçin ve kullanım açıklamasını okuyun.
+2. **Hazır depolar** ekranından bir depo seçin. İlk sırada Film Merkezi’nin kendi eklenti deposu var.
+3. Arama ayarlarından sonra **Kendim seçeyim** seçeneğiyle kullanmak istediğiniz siteleri işaretleyin. Kurulum bitince uygulamayı kapatıp yeniden açın.
 
-| İşlem | Kısayol |
+![İlk kurulumda seçilebilen depolar](docs/repos.png)
+
+**Ana sayfa boş mu?** Eklenti kurmadan devam ettiyseniz henüz listelenecek bir şey yok. **Seçenekler → Güncelleme Merkezi** bölümünden istediğiniz zaman eklenti kurabilir veya başka depo ekleyebilirsiniz.
+
+![Depodaki sitelerin seçildiği ekran](docs/choose.png)
+
+## Klavye kısayolları
+
+| Tuş | Ne işe yarıyor? |
 | --- | --- |
-| Gezinme ve seçim | Fare veya yön tuşları ve Enter |
-| Geri dönme | Esc |
-| Oynatma ve duraklatma | Boşluk |
-| Tam ekran | F11 |
-| Çıkış | Ctrl+Q |
+| ↑ ↓ ← → | Menülerde gezinme |
+| Enter | Seçme |
+| Esc | Geri dönme |
+| Boşluk | Oynatma ve duraklatma |
+| F11 | Tam ekrana geçme ve çıkma |
+| Ctrl+Q | Uygulamayı kapatma |
 
-IPTV ayarlarında **M3U / M3U8 listeleri → Bilgisayardan M3U dosyası seç** ile yerel bir listeyi içe aktarabilirsiniz. Dosya boyutu sınırı 10 MiB’dir.
+Kendi IPTV listenizi kullanmak için IPTV ayarlarından **M3U / M3U8 listeleri → Bilgisayardan M3U dosyası seç** yolunu izleyin. En fazla 10 MiB boyutunda bir dosya seçebilirsiniz.
 
 ## Depolar
 
@@ -54,33 +74,36 @@ IPTV ayarlarında **M3U / M3U8 listeleri → Bilgisayardan M3U dosyası seç** i
 | sabribeyaz-bot | [Film Merkezi Eklentiler](https://github.com/sabribeyaz-bot/Film-Merkezi-Eklentiler) |
 | ismailhtuncer | [TizenTV Film Merkezi](https://github.com/ismailhtuncer/TizenTV-Film-Merkezi) |
 
-[Hazır depo listesi](uygulama/depolar/list.json) adresleri, depo kimliklerini, asgari revizyonları ve yayıncı anahtarlarının parmak izlerini içerir. Katalog kopyaları ve eklenti kodu dağıtıma dahil edilmez. İlk bağlantı başarısız olursa **Yeniden dene** ile tekrar deneyin. Kaldırılan depolar sonraki açılışta geri eklenmez.
+Paketin içinde eklenti yok. [Depo listesinde](uygulama/depolar/list.json) adresler ve yayıncıları doğrulamak için gereken bilgiler var. Bir depoya bağlanamazsanız **Yeniden dene** düğmesini kullanın. Sildiğiniz depolar bir sonraki açılışta geri gelmez.
 
-**Yalnızca güvendiğiniz yayıncıların eklentilerini kurun.** İmzası doğrulanan bir eklenti de uygulamadaki verilere ve ağ yetkilerine erişebilir.
+**Yalnızca güvendiğiniz eklentileri kurun.** İmza kontrolünden geçen bir eklenti de uygulamadaki verilere erişebilir ve internet bağlantınızı kullanabilir.
 
 ## İçerik ve sorumluluk
 
-Film Merkezi Linux video barındırmaz, yayın hizmeti sunmaz ve içeriklere erişim izni vermez. Hazır depo listesi, üçüncü taraf kaynakların veya içeriklerin onaylandığı anlamına gelmez. Hangi eklentileri kuracağınıza ve hangi yayınları açacağınıza siz karar verirsiniz. Yalnızca erişim hakkınız olan içerikleri kullanın ve geçerli mevzuata uyun.
+Film Merkezi Linux video barındırmaz, yayın hizmeti sunmaz ve içeriklere erişim izni vermez. Bir deponun listede yer alması, içeriğinin onaylandığı anlamına gelmez. Yalnızca erişim hakkınız olan içerikleri kullanın ve geçerli mevzuata uyun.
 
-Linux sürümünün geliştiricileri, hukukun izin verdiği ölçüde üçüncü taraf içeriklerden ve bu kaynakların kullanımından doğan zararlardan sorumluluk kabul etmez. Kaynakların güvenliği, doğruluğu ve kesintisiz çalışması garanti edilmez. Bu açıklama kanunen kaldırılamayan hakları ve sorumlulukları etkilemez.
+Üçüncü taraf kaynakların güvenliğini, doğruluğunu veya kesintisiz çalışacağını garanti edemem. Hukukun izin verdiği ölçüde, bu kaynakların içeriğinden ve kullanımından doğan zararlardan sorumluluk kabul etmiyorum. Kanunen kaldırılamayan hak ve sorumluluklar saklıdır.
 
-Uygulamada ilk kurulumun **Kullanım bilgilendirmesi → Ayrıntıları oku** bölümünde hem Linux açıklamasını hem de özgün projenin kullanım koşullarını bulabilirsiniz.
+Ayrıntıları ilk kurulumda **Kullanım bilgilendirmesi → Ayrıntıları oku** bölümünde bulabilirsiniz.
 
-## Güncellemeler ve yerel veriler
+## Güncellemeler
 
-- **TV çekirdeği ve eklentiler** ilk kurulumdan sonra uygulama açıldığında denetlenir. **İncele → Güncelle** ile kurulu bileşenleri güncelleyebilirsiniz. Yeni siteleri ayrıca seçebilirsiniz.
-- **AppImage** açılışta Linux sürümünün GitHub Releases sayfasını kontrol eder. Daha yeni kararlı sürüm bulunduğunda onay ister. İndirme ve doğrulama tamamlandıktan sonra değişiklik bir sonraki açılışta etkinleşir. Dosyanın adı aynı kalır. Kaynak koddan çalıştırılan sürüm kendi dosyalarını değiştirmez.
-- **Profil** varsayılan olarak `~/.config/Film Merkezi/` altında tutulur. İzleme geçmişiniz, tercihleriniz ve IPTV bilgileriniz bu profilde bulunabilir. Destek isterken profilinizi veya kişisel yayın adreslerinizi paylaşmayın.
+Film Merkezi açılışta hem kendi çekirdeği hem de kurulu eklentiler için güncelleme olup olmadığına bakar. **İncele** ile değişiklikleri görebilir, **Güncelle** ile yükleyebilirsiniz.
 
-Linux sürümü HTML5 ve hls.js kullanır. Samsung AVPlay gerektiren biçimler desteklenmeyebilir. Ağ köprüsü genel IPv4 adreslerini kullanır. Yerel ağ sunucuları ve yalnız IPv6 üzerinden sunulan kaynaklar desteklenmez. Test ortamı CachyOS x86_64, KDE Plasma ve Electron 43’tür.
+AppImage kullanıyorsanız yeni bir Linux sürümü çıktığında da bildirim alırsınız. **Güncelle** dediğinizde uygulama yeni dosyayı indirir, doğrular ve eskisinin yerine koyar. Kapatıp yeniden açtığınızda yeni sürüm çalışır. Kaynak koddan çalıştırıyorsanız Linux sürümünü kendiniz güncellemeniz gerekir.
+
+## Sorun yaşarsanız
+
+Linux sürümünü CachyOS x86_64 üzerinde KDE Plasma ve Electron 43 ile denedim. Oynatıcı HTML5 ve hls.js kullanıyor. Samsung’un AVPlay oynatıcısını gerektiren bazı videolar açılmayabilir. Uygulamanın ağ bağlantısı yerel sunucuları ve yalnızca IPv6 ile erişilebilen kaynakları desteklemiyor.
+
+Linux’a özgü bir sorunla karşılaşırsanız [buradan bildirebilirsiniz](https://github.com/ALiAvkaya/Film-Merkezi-Linux/issues). Kullandığınız dağıtımı ve sorunun hangi adımda çıktığını yazmanız yardımcı olur. **Kişisel yayın adreslerinizi veya `~/.config/Film Merkezi/` klasörünü paylaşmayın.** Bu klasörde izleme geçmişiniz ve IPTV bilgileriniz bulunabilir.
 
 ## Lisanslar ve katkıda bulunanlar
 
-- **Özgün uygulama** — [enesk4yh4n-lab/TizenTV-Film-Merkezi](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi/tree/c83c9c5964f3cd1dacdaf7b502a9288b3bfefe96), Film Merkezi ve HDFilmCehennemi Nuvio katkıcıları. TV başlatıcısı 3.0.0 ve imzalı çekirdek 2.4.0 temel alınmıştır.
-- **Linux uyarlaması** — [Ali Avkaya](https://github.com/ALiAvkaya)
-- **Ortak yazar (Co-author)** — OpenAI Codex, yapay zekâ destekli kodlama, test ve belgeleme katkısı.
+Bu bağımsız uyarlamada [Film Merkezi TV’nin 3.0.0 sürümünü](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi/tree/c83c9c5964f3cd1dacdaf7b502a9288b3bfefe96) ve 2.4.0 imzalı çekirdeğini kullandım. Film Merkezi ve HDFilmCehennemi Nuvio katkıcılarının telif bildirimlerini korudum.
 
-Linux uyarlaması özgün TV projesi adına yayımlanmamıştır.
+- **Linux uyarlaması** — [Ali Avkaya](https://github.com/ALiAvkaya)
+- **Ortak yazar** — OpenAI Codex (yapay zekâ)
 
 [MIT lisansı](LICENSE) · [Özgün telif bildirimleri](uygulama/LICENSE) · [Üçüncü taraflar](uygulama/THIRD_PARTY_NOTICES.md) · [AppImage bileşenleri](docs/AppImage-LICENSE.txt) · [Derleme ve test](docs/DERLEME.md)
 
