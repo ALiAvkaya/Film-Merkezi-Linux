@@ -1,6 +1,7 @@
 {
   "name": "film-merkezi-linux",
   "productName": "Film Merkezi",
+  "description": "Samsung televizyonlar için geliştirilen Film Merkezi’nin bağımsız Linux sürümü.",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",

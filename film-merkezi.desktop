@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Film Merkezi
-Comment=Film, dizi ve IPTV medya merkezi
+Comment=Film ve dizilere göz atın, IPTV listenizi açın
 Exec=film-merkezi
 Icon=film-merkezi
 Terminal=false
